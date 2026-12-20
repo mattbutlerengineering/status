@@ -1,31 +1,46 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Matt Butler Engineering independent status monitor (Upptime)
+owner: mattbutlerengineering
+repo: status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Users API
+    url: https://api.mattbutlerengineering.com/api/v1/users/health
+    expectedStatusCodes:
+      - 200
+  - name: Reservations API
+    url: https://api.mattbutlerengineering.com/api/v1/reservations/health
+    expectedStatusCodes:
+      - 200
+  - name: Agent API
+    url: https://api.mattbutlerengineering.com/api/gen/health
+    expectedStatusCodes:
+      - 200
+  - name: Marketing
+    url: https://mattbutlerengineering.com/
+    expectedStatusCodes:
+      - 200
+  - name: Hospitality
+    url: https://mattbutlerengineering.com/hospitality/
+    expectedStatusCodes:
+      - 200
+  - name: Rialto
+    url: https://mattbutlerengineering.com/rialto/
+    expectedStatusCodes:
+      - 200
+  - name: Gen
+    url: https://mattbutlerengineering.com/gen/
+    expectedStatusCodes:
+      - 200
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  baseUrl: /status
+  name: Matt Butler Engineering Status
+  introTitle: "**Matt Butler Engineering** independent status monitor."
+  introMessage: Real-time uptime checks for mattbutlerengineering.com and API services, hosted independently on GitHub Pages so this status page stays reachable even during an origin outage.
   navbar:
     - title: Status
       href: /
+    - title: Website
+      href: https://mattbutlerengineering.com/
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
