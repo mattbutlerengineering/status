@@ -39,7 +39,7 @@ status-website:
   introMessage: Real-time uptime checks for mattbutlerengineering.com and API services, hosted independently on GitHub Pages so this status page stays reachable even during an origin outage.
   navbar:
     - title: Status
-      href: /
+      href: /status/
     - title: Website
       href: https://mattbutlerengineering.com/
     - title: GitHub
